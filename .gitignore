@@ -1,0 +1,7 @@
+/target/
+/test/
+/dist
+*.sh
+*.json
+Ergänzungen Rust-Core und GUI-Konzept.md
+Projektauftrag AudioExtractor.md
